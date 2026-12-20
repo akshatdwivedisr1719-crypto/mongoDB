@@ -164,7 +164,7 @@ Install their configured versions with `npm install`.
 
 ## Author
 
-**Your Name**
+**Akshat Dwivedi**
 
 ---
 
