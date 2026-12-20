@@ -1,0 +1,49 @@
+body{
+    background-color: #f5f0e6;
+    text-align: center;
+}
+
+.new{
+    background-color:#243b53;
+    color:#ffffff;
+    width: 400px;
+    margin:auto;
+    border-radius: 200px;
+}
+
+.data{
+    background-color: #243b53;
+    width: 370px;
+    height: 370px;
+    margin: auto;
+     color:#ffffff;
+     border-radius: 50px;
+}
+
+.chats{
+    border-style: dashed;
+}
+
+.heading{
+    margin: auto;
+    width: 400px;
+    height: 100px;
+    background-color:#243b53;
+    color:#ffffff;
+}
+
+label{
+    text-decoration: underline;
+}
+
+img{
+    border-radius: 200px;
+    height: 250px;
+    width:250px;
+}
+
+.dp{
+     border-radius: 50px;
+    height: 30px;
+    width:30px;
+}

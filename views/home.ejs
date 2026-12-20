@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-B/GM4XqrwHnWXNOWMbloTmrYXZg10cakYGmpfsR/bbzQ6JAJI4ihuyADKLnBgrCe" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <img src="https://store-images.s-microsoft.com/image/apps.28636.13655054093851568.04a4d8fc-dd15-4e4e-bd00-4bbe4247c42e.895bd12c-b133-4ee0-83d4-67b7b5e3221a">
+        <div class="heading">
+                <h1>WhatsApp Lite</h1>
+        </div>
+    </header>
+    <br><br>
+    <form class="form-field" method="get" action="http://localhost:8080/chat/new"><br>
+        <h2 style="color:cadetblue">Create New Message</h2><br>
+        <button class="btn">New Chat</button><br><br>
+    </form><br><br>
+    <div class="chats">
+    <%for(let chat of chats){%>
+        <div class="data"><br>
+            <%= chats.indexOf(chat)+1 %>
+            <br>
+            <p>
+                <b>From:<%= chat.from %></b><br><img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Anonymous.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" class="dp"><br>
+                <b>To:<%= chat.to %></b><br><img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/Anonymous.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" class="dp"><br>
+                <b>Message</b>:<%= chat.mssg %><br><br>
+                <b><%=chat.created_at.toString().split(" ").slice(0,4).join(" ")%></b>
+            </p><br>
+           <form method="get" action="http://localhost:8080/chat/update/<%= chat.id %>">
+            <button>Update Message</button>
+        </form><br>
+        <form method="post" action="http://localhost:8080/chat/delete/<%= chat.id %>?_method=DELETE">
+            <button>Delete Message</button>
+        </form><br>
+        </div><br>
+     <%  }%>
+    </div>
+</body>
+</html>

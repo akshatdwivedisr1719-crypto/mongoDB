@@ -1,0 +1,22 @@
+body{
+    background:  #f5f0e6;
+    text-align: center;
+}
+
+.about{
+     border-radius: 90px;
+    background-color: #dce5d5;
+    margin: auto;
+    color:#2f3a2f;
+}
+
+h3{
+    font-style: italic;
+}
+
+.form{
+    border-radius: 90px;
+    background-color: #dce5d5;
+    margin: auto;
+     color:#2f3a2f;
+}

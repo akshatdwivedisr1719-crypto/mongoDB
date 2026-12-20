@@ -1,0 +1,19 @@
+.form{
+    color:#ffffff;
+    background-color: #5c4033;
+    font-style: oblique;
+    height:400px;
+    width:400px;
+    border-radius: 100px;
+    margin: auto;
+}
+
+.head{
+    color:#ffffff;
+    background-color: #5c4033;
+}
+
+body{
+    background-color:#f5f0e6;
+    text-align: center;
+}
